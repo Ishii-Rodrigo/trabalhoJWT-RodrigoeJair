@@ -1,0 +1,22 @@
+﻿@model SecureApp.Models.User
+
+<div class="container mt-5">
+    <h2>Editar Usuário</h2>
+    <form asp-action="Edit" method="post">
+
+        <input type="hidden" asp-for="Id" />
+
+        <div class="form-group mb-3">
+            <label asp-for="Username"></label>
+            <input asp-for="Username" class="form-control" />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Nova Senha (deixe em branco para manter a atual)</label>
+            <input type="password" name="newPassword" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>
