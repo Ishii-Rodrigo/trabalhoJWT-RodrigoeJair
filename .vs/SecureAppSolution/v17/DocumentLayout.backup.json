@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -27,10 +35,6 @@
       "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\interfaces\\isoftdelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -41,10 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9A5EB3D8-583C-43CC-9482-E1FF07A1423E}|SecureApp\\SecureApp.csproj|c:\\users\\mtrod\\desktop\\secureappsolution\\secureapp\\migrations\\20260530001044_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -87,30 +87,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Home\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "SecureApp\\Views\\Home\\Privacy.cshtml",
-              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Home\\Privacy.cshtml",
-              "RelativeToolTip": "SecureApp\\Views\\Home\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-02T00:43:27.249Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "SecureApp\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "SecureApp\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-02T00:50:56.979Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "ISoftDelete.cs",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Interfaces\\ISoftDelete.cs",
               "RelativeDocumentMoniker": "SecureApp\\Interfaces\\ISoftDelete.cs",
@@ -122,7 +98,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "SecureApp\\Data\\AppDbContext.cs",
@@ -134,12 +110,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "UserController.cs",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "SecureApp\\Controllers\\UserController.cs",
-              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Controllers\\UserController.cs*",
-              "RelativeToolTip": "SecureApp\\Controllers\\UserController.cs*",
+              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "SecureApp\\Controllers\\UserController.cs",
               "ViewState": "AgIAADUAAAAAAAAAAAAswD8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-02T00:36:36.951Z",
@@ -147,7 +123,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "SecureApp\\Controllers\\HomeController.cs",
@@ -160,12 +136,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "SecureApp\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Controllers\\AuthController.cs*",
-              "RelativeToolTip": "SecureApp\\Controllers\\AuthController.cs*",
+              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SecureApp\\Controllers\\AuthController.cs",
               "ViewState": "AgIAAD0AAAAAAAAAAAAYwHMAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-02T00:31:15.98Z",
@@ -173,7 +149,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\User\\Edit.cshtml",
               "RelativeDocumentMoniker": "SecureApp\\Views\\User\\Edit.cshtml",
@@ -186,7 +162,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "SecureApp\\Views\\Home\\Index.cshtml",
@@ -194,11 +170,49 @@
               "RelativeToolTip": "SecureApp\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-02T00:43:30.739Z"
+              "WhenOpened": "2026-06-02T00:43:30.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "SecureApp\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "SecureApp\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T00:59:20.899Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SecureApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SecureApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T00:50:56.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SecureApp\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "SecureApp\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T00:43:27.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\Auth\\Login.cshtml",
               "RelativeDocumentMoniker": "SecureApp\\Views\\Auth\\Login.cshtml",
@@ -207,18 +221,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-06-02T00:44:25.141Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\User\\Index.cshtml",
-              "RelativeDocumentMoniker": "SecureApp\\Views\\User\\Index.cshtml",
-              "ToolTip": "C:\\Users\\mtrod\\Desktop\\SecureAppSolution\\SecureApp\\Views\\User\\Index.cshtml",
-              "RelativeToolTip": "SecureApp\\Views\\User\\Index.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAADoAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-02T00:59:20.899Z"
             },
             {
               "$type": "Document",
