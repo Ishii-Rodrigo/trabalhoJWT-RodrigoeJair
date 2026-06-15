@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SecureApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e1c71c28e715bc712a20d62d43c91a8d2d0fbb5")]
 [assembly: System.Reflection.AssemblyProductAttribute("SecureApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SecureApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

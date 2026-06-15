@@ -113,3 +113,4 @@ C:\Users\mtrod\Desktop\SecureAppSolution\SecureApp\obj\Debug\net8.0\refint\Secur
 C:\Users\mtrod\Desktop\SecureAppSolution\SecureApp\obj\Debug\net8.0\SecureApp.pdb
 C:\Users\mtrod\Desktop\SecureAppSolution\SecureApp\obj\Debug\net8.0\SecureApp.genruntimeconfig.cache
 C:\Users\mtrod\Desktop\SecureAppSolution\SecureApp\obj\Debug\net8.0\ref\SecureApp.dll
+C:\Users\mtrod\Desktop\SecureAppSolution\SecureApp\obj\Debug\net8.0\SecureApp.sourcelink.json
